@@ -45,7 +45,7 @@ rf_pipeline = Pipeline(
     ]
 )
 
-# Small parameter grid for student-level tuning
+# Define a compact parameter grid for hyperparameter tuning
 param_grid = {
     "model__n_estimators": [100, 150],
     "model__max_depth": [None, 10],
